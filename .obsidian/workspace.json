@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "d2194b71e1c3a395",
+    "type": "split",
+    "children": [
+      {
+        "id": "6501ebc1d7bb0ee6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fba6eeb10a43781d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Requerimientos mínimos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Requerimientos mínimos"
+            }
+          },
+          {
+            "id": "33ce25e9345332aa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Implementación de sistema de gestión de inventario y facturación para Lubricentro Aceites María Elena.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Implementación de sistema de gestión de inventario y facturación para Lubricentro Aceites María Elena"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d0fc5bee371c61d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "603d98ff5a9f339b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "079b41103e7aee9e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "380e02fd1d71c37c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "13c7a3a9ea64e81a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "05aaa161fdb96f09",
+    "type": "split",
+    "children": [
+      {
+        "id": "8b7f667d40560b13",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64fdf6bf4c8d5878",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Jorge Coronado/Bienvenido.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Bienvenido"
+            }
+          },
+          {
+            "id": "039cc73184372dcd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Jorge Coronado/Bienvenido.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Bienvenido"
+            }
+          },
+          {
+            "id": "8ce93d4b151e629f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c06c647518032a1a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Jorge Coronado/Bienvenido.md"
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Bienvenido"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "33ce25e9345332aa",
+  "lastOpenFiles": [
+    "mso49E5.tmp",
+    "mso4753.tmp",
+    "~WRL2138.tmp",
+    "~WRD2040.tmp",
+    "Desarrollo e Implementación de un sistema de gestión.pdf",
+    "msoA313.tmp",
+    "mso9F98.tmp",
+    "~WRL0864.tmp",
+    "~WRD0751.tmp",
+    "~WRL1691.tmp",
+    "~WRD1574.tmp",
+    "Proyecto Final/Diagrama_de_Secuencia.png",
+    "Proyecto Final/Diagrama_de_Actividad.png",
+    "Proyecto Final/Diagrama_Clases.png",
+    "Proyecto Final/Diagrama_de_Caso_de_Uso.png",
+    "Proyecto Final/Diagrama_de_Clase.png",
+    "Proyecto Final/MER.png",
+    "Pruebas.md",
+    "Requerimientos mínimos.md",
+    "Implementación de sistema de gestión de inventario y facturación para Lubricentro Aceites María Elena.md",
+    "Diagrama_De_Clase.jpg",
+    "Examen Parcial.md",
+    "2do Parcial/Diagrama_de_Actividades.png",
+    "2do Parcial/Diagrama_de_clase.png",
+    "Examen.jpg",
+    "Diagrama1.md",
+    "Diagrama Entidad Relación.md",
+    "Diagrama de estado.md",
+    "Prácticas.md",
+    "Jorge Coronado/Bienvenido.md",
+    "Jorge Coronado/System Analysis and Design.md"
+  ]
+}

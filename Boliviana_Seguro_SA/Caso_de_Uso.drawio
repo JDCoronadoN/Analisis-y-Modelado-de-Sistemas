@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0" version="24.8.4">
+  <diagram name="Página-1" id="2XNbqgARsvZokt0TdFAk">
+    <mxGraphModel dx="839" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-1" target="z91NY8O3tkbtbvNbu2Ei-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-1" value="Cliente" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="110" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-4" value="Agente de seguro" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="120" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-5" target="z91NY8O3tkbtbvNbu2Ei-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-5" value="Administrado de sistema" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="330" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-6" target="z91NY8O3tkbtbvNbu2Ei-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-6" value="Accionista" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="425" y="330" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-10" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Adquiere&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;una&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;poliza&lt;/div&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="280" y="60" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-12" value="Reporta&lt;div&gt;un&lt;/div&gt;&lt;div&gt;siniestro&lt;/div&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="140" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.16;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-1" target="z91NY8O3tkbtbvNbu2Ei-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-14" value="Registrar&lt;br&gt;la&lt;div&gt;póliza&lt;/div&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-15" value="Activar Siniestro" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="10" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-16" value="Registrar Siniestro" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="220" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-17" value="Concluir Siniestro" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.55;entryY=0.95;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-4" target="z91NY8O3tkbtbvNbu2Ei-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.16;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-4" target="z91NY8O3tkbtbvNbu2Ei-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.875;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-4" target="z91NY8O3tkbtbvNbu2Ei-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.625;entryY=0.2;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z91NY8O3tkbtbvNbu2Ei-4" target="z91NY8O3tkbtbvNbu2Ei-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-22" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Gestionar&lt;/div&gt;&lt;div&gt;configuración&lt;/div&gt;&lt;div&gt;del sistema&lt;/div&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="215" y="320" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z91NY8O3tkbtbvNbu2Ei-24" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Visualizar&lt;/div&gt;&lt;div&gt;reportes sobre&lt;/div&gt;&lt;div&gt;estado de OP&lt;/div&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="490" y="320" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

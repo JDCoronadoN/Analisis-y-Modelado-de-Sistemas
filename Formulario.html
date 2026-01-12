@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro de Trámite</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .form-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+        .form-title {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        .form-group textarea {
+            resize: vertical;
+        }
+        .form-group input:invalid,
+        .form-group select:invalid {
+            border-color: red;
+        }
+        .form-submit {
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+        .form-submit:hover {
+            background-color: #0056b3;
+        }
+        .required {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2 class="form-title">Formulario de Registro de Trámite</h2>
+    <form id="registroTramite">
+        <!-- Tipo de Trámite -->
+        <div class="form-group">
+            <label for="tipoTramite">Tipo de Trámite <span class="required">*</span></label>
+            <select id="tipoTramite" name="tipoTramite" required>
+                <option value="" disabled selected>Seleccione el tipo de trámite</option>
+                <option value="licencia">Obtener Licencia</option>
+                <option value="baja">Baja</option>
+                <option value="cambioDireccion">Cambio de Dirección</option>
+                <option value="recategorizacion">Recategorización</option>
+            </select>
+        </div>
+
+        <!-- Datos del Gestor -->
+        <h3>Datos del Gestor</h3>
+        <div class="form-group">
+            <label for="numeroCarnet">Número de Carnet <span class="required">*</span></label>
+            <input type="text" id="numeroCarnet" name="numeroCarnet" required pattern="[0-9]{5,10}" title="Debe contener entre 5 y 10 dígitos numéricos">
+        </div>
+        <div class="form-group">
+            <label for="nombreGestor">Nombre Completo</label>
+            <input type="text" id="nombreGestor" name="nombreGestor">
+        </div>
+        <div class="form-group">
+            <label for="telefonoGestor">Teléfono</label>
+            <input type="tel" id="telefonoGestor" name="telefonoGestor" pattern="[0-9]{8,10}" title="Debe contener entre 8 y 10 dígitos numéricos">
+        </div>
+        <div class="form-group">
+            <label for="direccionGestor">Dirección</label>
+            <input type="text" id="direccionGestor" name="direccionGestor">
+        </div>
+
+        <!-- Datos del Propietario -->
+        <h3>Datos del Propietario</h3>
+        <div class="form-group">
+            <label for="nombrePropietario">Nombre o Número de Patente <span class="required">*</span></label>
+            <input type="text" id="nombrePropietario" name="nombrePropietario" required>
+        </div>
+
+        <!-- Descripción de Documentos Entregados -->
+        <div class="form-group">
+            <label for="documentosEntregados">Descripción de Documentos Entregados</label>
+            <textarea id="documentosEntregados" name="documentosEntregados" rows="4"></textarea>
+        </div>
+
+        <!-- Botón de Enviar -->
+        <button type="submit" class="form-submit">Registrar Trámite</button>
+    </form>
+</div>
+
+<script>
+    // Validación adicional en JavaScript
+    document.getElementById('registroTramite').addEventListener('submit', function(event) {
+        if (!this.checkValidity()) {
+            alert("Por favor, complete todos los campos obligatorios.");
+            event.preventDefault();
+        }
+    });
+</script>
+
+</body>
+</html>
